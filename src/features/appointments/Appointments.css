@@ -1,0 +1,235 @@
+.appointments-page-content { padding: 36px 40px; }
+
+.apts-layout {
+  display: grid;
+  grid-template-columns: 1fr 460px;
+  gap: 28px;
+  align-items: flex-start;
+  max-width: 1100px;
+}
+
+/* Panels */
+.booking-panel,
+.apt-list-panel {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #E0EAEA;
+  padding: 32px;
+  box-shadow: 0 4px 20px rgba(7,57,60,0.06);
+}
+
+.panel-title { font-size: 1.15rem; font-weight: 700; color: #07393C; margin-bottom: 6px; }
+.panel-subtitle { font-size: 0.85rem; color: #6B8B8D; margin-bottom: 24px; }
+
+/* Booking Form */
+.booking-form { display: flex; flex-direction: column; gap: 18px; }
+
+.book-field label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #334;
+  margin-bottom: 7px;
+}
+
+.book-field select,
+.book-field input[type="date"],
+.book-field textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #D8E8E8;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-family: 'Inter', sans-serif;
+  color: #0d2426;
+  background: #F8FAFA;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.2s;
+}
+.book-field select:focus,
+.book-field input[type="date"]:focus,
+.book-field textarea:focus {
+  border-color: #07393C;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(7,57,60,0.08);
+}
+.book-field textarea { resize: vertical; }
+
+/* Time Grid */
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.time-slot {
+  background: #F8FAFA;
+  border: 1.5px solid #D8E8E8;
+  border-radius: 8px;
+  padding: 9px 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  color: #6B8B8D;
+  cursor: pointer;
+  transition: all 0.18s;
+  text-align: center;
+}
+.time-slot:hover { border-color: #07393C; color: #07393C; background: #F0F9F9; }
+.time-slot.selected { background: #07393C; border-color: #07393C; color: #fff; }
+
+.book-submit-btn {
+  background: linear-gradient(135deg, #07393C, #0a5256);
+  color: #fff;
+  border: none;
+  padding: 13px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.25s;
+  box-shadow: 0 4px 14px rgba(7,57,60,0.25);
+}
+.book-submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(7,57,60,0.35); }
+.book-submit-btn:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+
+/* Appointment List */
+.apt-list { display: flex; flex-direction: column; gap: 12px; }
+
+.apt-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1.5px solid #E0EAEA;
+  border-radius: 12px;
+  padding: 16px 18px;
+  transition: border-color 0.2s;
+}
+.apt-item:hover { border-color: rgba(7,57,60,0.25); }
+
+.apt-item-left { flex: 1; }
+.apt-service { font-size: 0.95rem; font-weight: 700; color: #07393C; margin-bottom: 4px; }
+.apt-time { font-size: 0.82rem; color: #6B8B8D; }
+.apt-notes { font-size: 0.8rem; color: #6B8B8D; margin-top: 4px; }
+
+.apt-status-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+  margin-left: 12px;
+}
+
+.apt-empty {
+  text-align: center;
+  color: #6B8B8D;
+  font-size: 0.9rem;
+  padding: 40px 20px;
+  font-style: italic;
+}
+
+/* Live Summary Preview */
+.apt-summary-preview {
+  background: #F8FAFA;
+  border: 1.5px solid #E0EAEA;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.apt-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.apt-summary-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6B8B8D;
+  white-space: nowrap;
+}
+
+.apt-summary-value {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #07393C;
+  text-align: right;
+}
+
+.apt-summary-price {
+  font-weight: 700;
+  color: #07393C;
+}
+
+.apt-summary-empty {
+  color: #b0c8c9;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.apt-summary-divider {
+  border-top: 1.5px dashed #D8E8E8;
+  margin: 4px 0;
+}
+
+.apt-summary-total .apt-summary-label,
+.apt-summary-total .apt-summary-value {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #07393C;
+}
+
+/* History section */
+.apt-history-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #07393C;
+  margin-bottom: 12px;
+  letter-spacing: 0.2px;
+}
+
+/* Popup reuse */
+.error-popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+.error-popup-box {
+  background: #fff;
+  padding: 36px 40px;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  text-align: center;
+  max-width: 360px;
+  width: 90%;
+  animation: popIn 0.3s cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+}
+.error-icon { font-size: 2.5rem; margin-bottom: 12px; }
+.error-popup-box h3 { color: #0d2426; margin-bottom: 10px; font-size: 1.2rem; font-weight: 700; }
+.error-popup-box p { color: #6B8B8D; font-size: 0.9rem; margin-bottom: 28px; line-height: 1.5; }
+.popup-close-btn {
+  background: linear-gradient(135deg, #07393C, #0a5256);
+  color: #fff;
+  border: none;
+  padding: 11px 28px;
+  border-radius: 9px;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+}
+@keyframes popIn {
+  0%   { transform: scale(0.85); opacity: 0; }
+  100% { transform: scale(1);    opacity: 1; }
+}

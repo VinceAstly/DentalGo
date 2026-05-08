@@ -1,0 +1,237 @@
+/* Profile uses same sidebar/nav styles from Dashboard */
+.profile-section {
+  padding: 36px 40px;
+  background: #F0F7F7;
+  flex: 1;
+}
+.section-title {
+  color: #07393C;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 28px;
+  letter-spacing: -0.3px;
+}
+
+.profile-layout {
+  display: flex;
+  gap: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+/* ── Profile Card ── */
+.profile-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 36px 32px;
+  box-shadow: 0 4px 20px rgba(7,57,60,0.06);
+  border: 1px solid #E0EAEA;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-avatar-wrapper {
+  position: relative;
+  width: 100px; height: 100px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  cursor: pointer;
+  overflow: hidden;
+  border: 3px solid #E0EAEA;
+  transition: border-color 0.2s;
+}
+.profile-avatar-wrapper:hover { border-color: #07393C; }
+
+.profile-avatar-large {
+  width: 100px; height: 100px;
+  border-radius: 50%;
+  margin-bottom: 0;
+}
+.placeholder-avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #07393C, #0a5256);
+  margin-bottom: 0;
+}
+.upload-icon { color: #fff; font-size: 2rem; opacity: 0.5; }
+.avatar-hover-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(7,57,60,0.6);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.profile-avatar-wrapper:hover .avatar-hover-overlay { opacity: 1; }
+
+.profile-display-name {
+  color: #07393C;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.profile-form { width: 100%; }
+
+.form-group { margin-bottom: 14px; }
+.left-align label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #6B8B8D;
+  margin-bottom: 6px;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #D8E8E8;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.88rem;
+  box-sizing: border-box;
+  outline: none;
+  color: #0d2426;
+  transition: all 0.2s ease;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #07393C;
+  box-shadow: 0 0 0 4px rgba(7,57,60,0.08);
+}
+.form-group textarea { resize: vertical; min-height: 80px; }
+
+.read-only-input { background: #F0F5F5; color: #6B8B8D; cursor: not-allowed; }
+
+.change-password-link { text-align: right; margin-bottom: 22px; }
+.link-style-btn {
+  background: none;
+  border: none;
+  color: #6B8B8D;
+  font-size: 0.8rem;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s;
+}
+.link-style-btn:hover { color: #07393C; }
+
+.update-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #07393C, #0a5256);
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(7,57,60,0.25);
+}
+.update-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(7,57,60,0.35); }
+
+/* ── Appointments Column ── */
+.appointments-column { width: 60%; display: flex; flex-direction: column; gap: 24px; }
+.appointments-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 20px rgba(7,57,60,0.06);
+  border: 1px solid #E0EAEA;
+}
+.appointments-card h3 { color: #07393C; font-size: 1.1rem; font-weight: 700; margin-bottom: 18px; }
+
+.appointment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1.5px solid #E0EAEA;
+  padding: 14px 18px;
+  border-radius: 10px;
+  transition: border-color 0.2s;
+}
+.appointment-item:hover { border-color: rgba(7,57,60,0.3); }
+.appointment-item span { color: #07393C; font-size: 0.9rem; font-weight: 500; }
+
+.edit-apt-btn {
+  background: linear-gradient(135deg, #07393C, #0a5256);
+  color: #fff;
+  border: none;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.edit-apt-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(7,57,60,0.3); }
+
+.history-card { min-height: 160px; }
+.empty-history { color: #6B8B8D; font-style: italic; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; height: 80px; }
+
+/* ── Password Modal ── */
+.error-popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+.error-popup-box {
+  background: #fff;
+  padding: 36px 40px;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  text-align: center;
+  max-width: 360px;
+  width: 90%;
+  animation: popIn 0.3s cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+}
+.error-icon { font-size: 2.5rem; margin-bottom: 12px; }
+.error-popup-box h3 { color: #0d2426; margin-bottom: 10px; font-size: 1.2rem; font-weight: 700; }
+.error-popup-box p { color: #6B8B8D; font-size: 0.9rem; margin-bottom: 28px; line-height: 1.5; }
+.popup-close-btn {
+  background: linear-gradient(135deg, #07393C, #0a5256);
+  color: #fff;
+  border: none;
+  padding: 11px 28px;
+  border-radius: 9px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.popup-close-btn:hover { transform: translateY(-1px); }
+
+.password-modal { max-width: 400px !important; }
+.password-subtitle { margin-bottom: 18px !important; color: #6B8B8D; font-size: 0.88rem; }
+.password-form { width: 100%; text-align: left; }
+.modal-action-buttons { display: flex; gap: 12px; margin-top: 22px; justify-content: center; }
+.small-btn { width: auto; padding: 11px 28px; }
+.cancel-btn { background: #F0F5F5; color: #6B8B8D; box-shadow: none; }
+.cancel-btn:hover { background: #E0EAEA; transform: none; }
+
+@keyframes popIn {
+  0%   { transform: scale(0.85); opacity: 0; }
+  100% { transform: scale(1);    opacity: 1; }
+}
